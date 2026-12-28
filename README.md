@@ -1,65 +1,73 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
-  <img src="assets/banner.webp" width="100%" alt="Naro Pham, aspiring bridge engineer between Vietnam and Japan: business analysis and software testing">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/v2/hero.png">
+  <img src="assets/v2/hero.webp" width="100%" alt="Naro Pham, aspiring bridge engineer between Vietnam and Japan">
 </picture>
 
-I am a Software Engineering student at **FPT University, Vietnam** (2024–2028, expected), preparing for a career as a **bridge engineer (BrSE)** for Japanese projects. I turn business needs into clear requirements, then test that the software meets them. I also build web applications, so I can discuss a feature with both the client and the developers.
+<p align="center">
+Software Engineering student at <b>FPT University, Vietnam</b> (2024–2028, expected), preparing to be a <b>bridge engineer (BrSE)</b> for Japanese projects.<br>
+I turn business needs into clear requirements, then test that the software meets them.
+</p>
 
-| Focus | Role | What I do |
-|:--|:--|:--|
-| **Primary** | Business Analyst | Requirements, business rules, use cases, workflow and sequence diagrams |
-| **Primary** | Tester | Test design, integration test specifications, automated tests, defect fixing |
-| Supporting | Front-end and back-end developer | Web interfaces, Spring Boot services, SQL databases |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v2/roles-dark-m.png">
+  <source media="(max-width: 600px)" srcset="assets/v2/roles-light-m.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/roles-dark.png">
+  <img src="assets/v2/roles-light.png" width="100%" alt="What I do. Primary: business analysis (requirements, business rules, use cases, workflow diagrams) and software testing (test design, integration test specifications, automated tests). Supporting: web development (front end, Spring Boot, SQL).">
+</picture>
 
-## Skills
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v2/skills-dark-m.png">
+  <source media="(max-width: 600px)" srcset="assets/v2/skills-light-m.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/skills-dark.png">
+  <img src="assets/v2/skills-light.png" width="100%" alt="Skills. Business analysis: requirements elicitation, SRS, use cases, business rules, UML, wireframes, Visual Paradigm. Testing: test case design, integration and regression testing, JUnit 5, Mockito, JaCoCo. Back end: Java, Spring Boot, SQL Server, Prisma. Front end: HTML, CSS, JavaScript, TypeScript, React, Next.js. Collaboration: Git, GitHub, pull requests, documentation. Languages: Vietnamese (native), English (second language), Japanese (currently studying).">
+</picture>
 
-| Area | Skills and tools |
-|:--|:--|
-| **Business analysis** | Requirements elicitation · SRS · Use cases · Business rules · UML · Wireframes · Visual Paradigm |
-| **Testing** | Test case design · Integration and regression testing · Code coverage<br>![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-4B7F52) ![JaCoCo](https://img.shields.io/badge/JaCoCo-A33A26) |
-| **Back end** | ![Java](https://img.shields.io/badge/Java-B5651D) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4E8A2B?logo=springboot&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-A4262C) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white) |
-| **Front end** | ![HTML5](https://img.shields.io/badge/HTML5-C9431F?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1D5F9E) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) |
-| **Collaboration** | ![Git](https://img.shields.io/badge/Git-C8402A?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) · Pull requests · Technical documentation |
-| **Languages** | Vietnamese (native) · Japanese (currently studying) |
+<a href="https://github.com/Masanori-Satoh/SWP_RMS_Group-2">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v2/rms-dark-m.png">
+  <source media="(max-width: 600px)" srcset="assets/v2/rms-light-m.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/rms-dark.png">
+  <img src="assets/v2/rms-light.png" width="100%" alt="Featured project: Recruitment Management System, Offer Management module. 8 workflows documented, 55 integration test cases specified, more than 240 automated tests. HR drafts an offer, the director approves or rejects it, HR issues it and the candidate accepts or declines.">
+</picture>
+</a>
 
-## Featured project: Recruitment Management System
+<p align="center">
+<a href="https://github.com/Masanori-Satoh/SWP_RMS_Group-2">Repository</a> &nbsp;·&nbsp;
+<a href="https://github.com/Masanori-Satoh/SWP_RMS_Group-2/blob/main/docs/members/huyenpt/offer-integration-test-specification-refactored.md">Test specification</a> &nbsp;·&nbsp;
+<a href="https://github.com/Masanori-Satoh/SWP_RMS_Group-2/blob/main/docs/members/huyenpt/offer-management-flow-analysis.md">Workflow analysis (Vietnamese)</a>
+</p>
 
-A five-member university project built with Spring Boot and SQL Server. I was responsible for the **Offer Management** module, from workflow analysis to code and testing.
+<h3 align="center">Personal projects</h3>
 
-<img src="assets/workflow.png" width="100%" alt="Offer workflow. HR drafts an offer and submits it to the director. The director approves it, or rejects it with a reason. HR issues the approved offer, and the candidate accepts or declines before the deadline.">
+<a href="https://naropham.github.io/phan-rac/">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v2/phan-rac-card-dark-m.png">
+  <source media="(max-width: 600px)" srcset="assets/v2/phan-rac-card-light-m.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/phan-rac-card-dark.png">
+  <img src="assets/v2/phan-rac-card-light.png" width="100%" alt="Arakawa Garbage Guide: garbage collection calendar and sorting guide for Arakawa City, Tokyo">
+</picture>
+</a>
 
-- **Analysis:** documented 8 workflows across 3 roles (HR, director, candidate), with a sequence diagram specification.
-- **Testing:** specified 55 manual integration test cases. The module also has more than 240 automated tests, most of them from my commits.
-- **Development:** built offer screens, approval logic, notifications and Excel export.
+<a href="https://naropham.github.io/yen-tam/">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v2/yen-tam-card-dark-m.png">
+  <source media="(max-width: 600px)" srcset="assets/v2/yen-tam-card-light-m.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/yen-tam-card-dark.png">
+  <img src="assets/v2/yen-tam-card-light.png" width="100%" alt="Yên Tâm: budgeting app for Vietnamese students in Japan">
+</picture>
+</a>
 
-[Repository](https://github.com/Masanori-Satoh/SWP_RMS_Group-2) · [Test specification](https://github.com/Masanori-Satoh/SWP_RMS_Group-2/blob/main/docs/members/huyenpt/offer-integration-test-specification-refactored.md) · [Workflow analysis (Vietnamese)](https://github.com/Masanori-Satoh/SWP_RMS_Group-2/blob/main/docs/members/huyenpt/offer-management-flow-analysis.md)
+<a href="https://github.com/naropham/dekiru-library">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v2/dekiru-card-dark-m.png">
+  <source media="(max-width: 600px)" srcset="assets/v2/dekiru-card-light-m.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/dekiru-card-dark.png">
+  <img src="assets/v2/dekiru-card-light.png" width="100%" alt="Dekiru 3D: Japanese learning platform built with Next.js, TypeScript and PostgreSQL">
+</picture>
+</a>
 
-## Personal projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://naropham.github.io/phan-rac/"><img src="assets/phan-rac.png" alt="Garbage guide on desktop and phone, showing today's collection"></a>
-<h3>Arakawa Garbage Guide</h3>
-<p>Collection calendar and sorting guide for Arakawa City, Tokyo. Covers 2,250 addresses in Vietnamese, English and Japanese, and works offline.</p>
-<p><a href="https://naropham.github.io/phan-rac/">Live app</a> · <a href="https://github.com/naropham/phan-rac">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://naropham.github.io/yen-tam/"><img src="assets/yen-tam.png" alt="Yên Tâm on three phones: monthly spending, daily budget and shop map"></a>
-<h3>Yên Tâm</h3>
-<p>Budgeting app for Vietnamese students in Japan. Tracks yen and dong, monitors the 28-hour weekly work limit, and finds shops in Tokyo.</p>
-<p><a href="https://naropham.github.io/yen-tam/">Live app</a> · <a href="https://github.com/naropham/yen-tam">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/naropham/dekiru-library"><img src="assets/dekiru.png" alt="Dekiru 3D kana chart with hiragana and romanised readings"></a>
-</td>
-<td width="50%" valign="top">
-<h3>Dekiru 3D</h3>
-<p>Japanese learning platform based on the <em>Dekiru Nihongo</em> textbooks: 30 lessons with JLPT-style quizzes, kanji writing and speaking practice.</p>
-<p>Next.js, TypeScript, PostgreSQL</p>
-<p><a href="https://github.com/naropham/dekiru-library">Code</a></p>
-</td>
-</tr>
-</table>
+<p align="center">Source code:
+<a href="https://github.com/naropham/phan-rac">Garbage Guide</a> &nbsp;·&nbsp;
+<a href="https://github.com/naropham/yen-tam">Yên Tâm</a> &nbsp;·&nbsp;
+<a href="https://github.com/naropham/dekiru-library">Dekiru 3D</a>
+</p>
