@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/v2/hero.png">
-  <img src="assets/v2/hero.webp" width="100%" alt="Naro Pham, aspiring bridge engineer between Vietnam and Japan">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/v2/hero-seasons.png">
+  <img src="assets/v2/hero-seasons.webp" width="100%" alt="Naro Pham, aspiring bridge engineer between Vietnam and Japan">
 </picture>
 
 <p align="center">
