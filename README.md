@@ -1,4 +1,7 @@
-<img src="assets/banner.png" width="100%" alt="Naro Pham, aspiring bridge engineer between Vietnam and Japan: business analysis and software testing">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.png">
+  <img src="assets/banner.webp" width="100%" alt="Naro Pham, aspiring bridge engineer between Vietnam and Japan: business analysis and software testing">
+</picture>
 
 I am a Software Engineering student at **FPT University, Vietnam** (2024–2028, expected), preparing for a career as a **bridge engineer (BrSE)** for Japanese projects. I turn business needs into clear requirements, then test that the software meets them. I also build web applications, so I can discuss a feature with both the client and the developers.
 
